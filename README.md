@@ -2,14 +2,6 @@
 
 🚀 Um gerador de CSS interativo que permite criar estilos de forma visual e dinâmica em tempo real.
 
-## 🌐 Acesse o projeto
-🔗 (adicione aqui o link quando fizer deploy)
-
----
-
-## 📸 Preview
-<img src="preview.png" alt="Preview do projeto" width="600"/>
-
 ---
 
 ## 🛠️ Tecnologias
