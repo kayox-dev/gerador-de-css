@@ -11,13 +11,13 @@ async function gerarCodigo() {
     let resultadoCodigo = document.querySelector(".resultado-codigo")
 
     let resposta = await fetch(endereco, {
-        method: "<sua-metodo-aqui>",
+        method: "POST",
         headers: {
-            "Content-Type": "<sua-content-type-aqui>",
+            "Content-Type": "application/json",
             "Authorization": "Bearer <sua-chave-aqui>"
         },
         body: JSON.stringify({
-            model: "<sua-modelo-aqui>",
+            model: "<seu-modelo-aqui>",
             messages: [
                 {
                     role: "system",
